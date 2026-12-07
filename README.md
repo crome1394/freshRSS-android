@@ -1,6 +1,6 @@
-<div align="center">
-
 # FreshRSS Android
+
+<img src="fastlane/metadata/android/en-US/images/icon.png" width="96" align="right" alt="">
 
 A personal Android reader for your own [FreshRSS](https://freshrss.org/) server, and the phone companion to the quickshell FreshRSS widget.
 
@@ -10,8 +10,6 @@ A personal Android reader for your own [FreshRSS](https://freshrss.org/) server,
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.0-7f52ff?logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285f4?logo=jetpackcompose&logoColor=white)](https://developer.android.com/compose)
 [![License: MIT](https://img.shields.io/github/license/crome1394/freshRSS-android?color=bb9af7)](LICENSE)
-
-</div>
 
 Point it at your server (LAN, Tailscale, or HTTPS). No third-party account, no tracking, and articles load no images unless you ask.
 
